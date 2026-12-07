@@ -7,7 +7,7 @@ const GAS_API_URL = "https://script.google.com/macros/s/AKfycbxrcbRZOZdq3gLC798d
 
 let APP_CONFIG = {
   namaSekolah: "SMK NEGERI 1 SAWAN",
-  judulAplikasi: "CBT INFORMATIKA",
+  judulAplikasi: "CBT ONLINE - REMEDI",
   mataPelajaran: "INFORMATIKA (SUMATIF AKHIR TAHUN - KELAS X)",
   durasiMenit: 120,
   jumlahSoal: 50,
