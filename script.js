@@ -3,7 +3,7 @@
  * TEMPELKAN URL WEB APP GOOGLE APPS SCRIPT ANDA DI BAWAH INI
  * ==========================================================================
  */
-const GAS_API_URL = "https://script.google.com/macros/s/AKfycbyGtEZOCB_2CxqnHt4PzAlK4PeKkfehRe-GC5VZ9FIcdjAEhiKAyNQTl0NimFly3FQCfw/exec";
+const GAS_API_URL = "https://script.google.com/macros/s/AKfycbxrcbRZOZdq3gLC798drlgT2tCpw-EOjkV6QnKIulFGGmrCKNTOhx3uPcuKTxIyoeWUMg/exec";
 
 let APP_CONFIG = {
   namaSekolah: "SMK NEGERI 1 SAWAN",
